@@ -1,100 +1,205 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Firdousi Karim | Project Manager Portfolio</title>
-  <style>
-    * { box-sizing: border-box; }
-    body { margin: 0; font-family: Arial, sans-serif; background: #f8fafc; color: #1e293b; line-height: 1.6; }
-    .container { width: 90%; max-width: 1100px; margin: auto; }
-    .hero { background: white; padding: 60px 0; border-bottom: 1px solid #e2e8f0; }
-    h1,h2,h3 { margin: 0 0 16px; }
-    h1 { font-size: 42px; }
-    h2 { font-size: 30px; margin-top: 40px; }
-    .subtitle { font-size: 22px; color: #475569; }
-    .btn {
-      display: inline-block; padding: 12px 20px; margin-right: 12px; margin-top: 20px;
-      text-decoration: none; border-radius: 12px; font-weight: bold;
-    }
-    .btn-primary { background: #0f172a; color: white; }
-    .btn-secondary { border: 1px solid #cbd5e1; color: #0f172a; background: white; }
-    .grid { display: grid; gap: 20px; }
-    .grid-2 { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
-    .grid-3 { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
-    .card {
-      background: white; padding: 24px; border-radius: 18px;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.06);
-    }
-    ul { padding-left: 18px; }
-    .metrics { margin-top: 30px; }
-    .footer { background: #0f172a; color: white; padding: 40px 0; margin-top: 50px; }
-    a { color: inherit; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Firdousi Karim | Project Manager Portfolio</title>
+<meta name="description" content="PMP®-certified Project Manager with 8 years of experience in IT application and infrastructure delivery.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f9fb;--ink:#152538;--mute:#52647a;--line:#d5dee8;--accent:#0b6e75;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1b29;--ink:#e8eef5;--mute:#a3b3c6;--line:#2a3b50;--accent:#5cc8c4;color-scheme:dark}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:1.05rem/1.6 "Source Sans 3",system-ui,sans-serif}
+main,header,footer{max-width:60rem;margin:auto;padding:2.5rem 1.25rem}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.15}
+h1{font-size:clamp(2.6rem,9vw,5rem)}
+h2{font-size:1.8rem;margin-bottom:1.25rem}
+h3{font-size:1.15rem}
+a{color:var(--accent);font-weight:600}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+section{padding:2.5rem 0;border-top:1px solid var(--line)}
+.role{font-size:1.3rem;color:var(--accent);margin:.5rem 0 1rem}
+p{max-width:68ch}
+.links{display:flex;flex-wrap:wrap;gap:1.5rem;margin-top:1.5rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.75rem}
+.grid p,.grid ul{color:var(--mute)}
+ul{padding-left:1.1rem}
+li{margin:.3rem 0}
+.job{padding:1.25rem 0}
+.bar{position:relative;height:.6rem;background:var(--line);border-radius:3px;margin:.6rem 0}
+.bar i{position:absolute;top:0;bottom:0;left:var(--s);width:var(--w);min-width:6px;background:var(--accent);border-radius:3px}
+.when{color:var(--mute)}
+summary{cursor:pointer;color:var(--accent);font-weight:600}
+.axis{display:flex;justify-content:space-between;color:var(--mute);font-size:.9rem}
+</style>
 </head>
 <body>
-  <section class="hero" style="background: linear-gradient(135deg, #ffffff 0%, #eef2ff 100%);">
-    <div class="container">
-      <h1>Firdousi Karim</h1>
-      <p class="subtitle">Project Manager | PMP® Certified | Global Delivery | Agile, PMO & Digital Transformation</p>
-      <p>PMP®-certified Project Manager with 7.5 years of experience delivering enterprise software, infrastructure, PMO governance, and digital transformation programs across BFSI, Government, Telecom, and Real Estate. Known for KPI-driven delivery, 95% on-time execution, and measurable business outcomes.</p>
-      <a class="btn btn-primary" href="https://www.linkedin.com/in/firdousikarim/" target="_blank">View LinkedIn</a>
-      <a class="btn btn-secondary" href="mailto:firu.douzi@gmail.com">Contact Me</a>
-    </div>
-  </section>
+<header>
+<h1>Firdousi Karim</h1>
+<p class="role">Project Manager, PMP® certified</p>
+<p>Project Manager with 8 years of experience delivering end-to-end IT application and infrastructure projects across Healthcare, Banking, Financial Services, Real Estate and Government. I manage remote and on-site teams and stakeholders across US and UAE markets, with a focus on cost optimization and business value.</p>
+<p style="margin-top:1rem"><strong>Open to IT industry Project Manager roles in the GCC: onsite, hybrid or remote. Ready to relocate.</strong></p>
+<nav class="links">
+<a href="mailto:firu.douzi@gmail.com">Email me</a>
+<a href="https://www.linkedin.com/in/firdousikarim/">View LinkedIn</a>
+<a href="#experience">See experience</a>
+</nav>
+</header>
 
- <div class="container">
-    <h2>Career Highlights</h2>
-    <div class="grid grid-3 metrics">
-      <div class="card">20+ Projects Delivered</div>
-      <div class="card">95% On-time Delivery</div>
-      <div class="card">30% Profitability Improvement</div>
-      <div class="card">20–30% Efficiency Gains</div>
-      <div class="card">INR 4 Crores Budget Managed</div>
-      <div class="card">US • UAE • India Stakeholders</div>
-    </div>
+<main>
+<section>
+<h2>Career achievements</h2>
+<div class="grid">
+<div><h3>30% higher project profitability</h3><p>Through budget optimization, cost controls and vendor renegotiation.</p></div>
+<div><h3>20+ IT projects delivered</h3><p>Valued up to INR 4 Crores, meeting quality, schedule and budget benchmarks.</p></div>
+<div><h3>20% sales growth</h3><p>With sustained 5% quarterly growth through KPI-driven performance tracking.</p></div>
+<div><h3>Less operational waste</h3><p>Improved resource utilization using Lean principles.</p></div>
+<div><h3>Measurable outcomes</h3><p>Established KPI frameworks and benefits realization tracking after delivery.</p></div>
+</div>
+</section>
 
-    <h2>Professional Timeline</h2>
-    <div class="grid grid-2">
-      <div class="card"><h3>Project Manager | ClaySys Technologies</h3><p>2022 – Present</p><p>Leading end-to-end delivery for US Credit Union platforms, KPI dashboards, governance reviews, Agile execution, and stakeholder reporting.</p></div>
-      <div class="card"><h3>Project Management Associate | Aabasoft</h3><p>2017 – 2020</p><p>Managed PMO operations, governance standards, vendor negotiations, documentation, risk registers, and delivery reviews.</p></div>
-      <div class="card"><h3>Business Telecom Consultant | UAE</h3><p>2015 – 2016</p><p>Handled KPI analysis, market research, product performance, and customer retention improvements.</p></div>
-    </div>
+<section id="experience">
+<h2>Experience</h2>
+<div class="axis" aria-hidden="true"><span>2015</span><span>2018</span><span>2021</span><span>2024</span><span>2027</span></div>
 
-    <h2>Core Skills</h2>
-    <div class="grid grid-3">
-      <div class="card"><h3>PMO & Delivery</h3><ul><li>Agile, Scrum, Waterfall</li><li>RAID Logs</li><li>KPI / OKR</li><li>Scope, Cost & Schedule</li><li>Benefits Realization</li></ul></div>
-      <div class="card"><h3>Tools & Tech</h3><ul><li>Azure DevOps</li><li>JIRA</li><li>MS Project</li><li>SharePoint</li><li>AWS / Azure Basics</li><li>API Integration</li></ul></div>
-      <div class="card"><h3>Leadership</h3><ul><li>Stakeholder Management</li><li>Vendor & RFP</li><li>Budget Forecasting</li><li>Lean Process Improvement</li><li>Cross-functional Leadership</li></ul></div>
-    </div>
+<div class="job">
+<h3>Project Manager, Poornam Info Vision</h3>
+<div class="when">August 2026 to present, India</div>
+<div class="bar" aria-hidden="true"><i style="--s:96.5%;--w:3.5%"></i></div>
+<p>Leading cross-functional remote and on-site teams delivering healthcare projects.</p>
+<details><summary>Responsibilities</summary><ul>
+<li>Manage client and stakeholder relationships, updates and issue resolution.</li>
+<li>Develop project plans, team KPIs, milestones and status reports.</li>
+<li>Gather business requirements and support scope definition and planning.</li>
+<li>Forecast and allocate resources.</li>
+<li>Manage risks, issues and change requests, with RAID logs and governance documentation.</li>
+</ul></details>
+</div>
 
-    <h2>Featured Projects</h2>
-    <div class="grid grid-2">
-      <div class="card"><h3>Credit Union Web & Mobile Apps</h3><p>Led Agile delivery for US financial institutions, improving customer engagement by 25% and ensuring secure compliant releases.</p></div>
-      <div class="card"><h3>Enterprise PMO Dashboard</h3><p>Improved reporting efficiency by 30% with governance dashboards, KPI baselines, and leadership-ready reporting.</p></div>
-      <div class="card"><h3>Smart Classroom Rollout</h3><p>Delivered multi-location digital classroom transformation with strong vendor governance and on-time execution.</p></div>
-      <div class="card"><h3>HR Process Automation</h3><p>Streamlined onboarding, appraisal, and task workflows, improving transparency and reducing repetitive tracking.</p></div>
-    </div>
+<div class="job">
+<h3>Project Manager, ClaySys Technologies</h3>
+<div class="when">June 2022 to April 2026, India</div>
+<div class="bar" aria-hidden="true"><i style="--s:61.8%;--w:32.6%"></i></div>
+<p>Led end-to-end delivery of IT application and infrastructure projects for US-based Credit Union clients.</p>
+<details><summary>Responsibilities</summary><ul>
+<li>Defined KPIs, performance baselines and success metrics.</li>
+<li>Maintained RAID logs for risks, issues, dependencies and assumptions.</li>
+<li>Managed schedules, budgets, forecasts and resource plans in MS Project and Azure DevOps.</li>
+<li>Implemented Agile and Scrum practices.</li>
+<li>Presented executive dashboards, coordinated teams and supported change adoption.</li>
+</ul></details>
+</div>
 
-    <h2>Certifications</h2>
-    <div class="grid grid-3">
-      <div class="card">PMP® – PMI</div>
-      <div class="card">Lean Six Sigma</div>
-      <div class="card">Agile Project Management</div>
-      <div class="card">Predictive PM</div>
-      <div class="card">PMI Citizen Developer</div>
-      <div class="card">Generative AI for PMs</div>
-    </div>
-  </div>
+<div class="job">
+<h3>Project Management Associate, Aabasoft Technologies</h3>
+<div class="when">December 2017 to December 2020, India</div>
+<div class="bar" aria-hidden="true"><i style="--s:24.3%;--w:25.7%"></i></div>
+<p>Supported PMO operations across multiple IT projects.</p>
+<details><summary>Responsibilities</summary><ul>
+<li>Introduced performance reviews and KPI frameworks, improving on-time delivery.</li>
+<li>Managed documentation, schedules, risk registers and financial tracking.</li>
+<li>Led vendor selection, RFPs and contract negotiations.</li>
+<li>Ran quarterly business reviews and designed onboarding and training programs.</li>
+</ul></details>
+</div>
 
-  <footer class="footer">
-    <div class="container">
-      <h2>Let’s Connect</h2>
-      <p>Email: firu.douzi@gmail.com</p>
-      <p>Location: Kerala, India</p>
-      <p><a href="https://www.linkedin.com/in/firdousikarim/" target="_blank">https://www.linkedin.com/in/firdousikarim/</a></p>
-    </div>
-  </footer>
+<div class="job">
+<h3>Business Telecom Consultant, Emerging Technologies LLC</h3>
+<div class="when">March 2015 to January 2016, UAE</div>
+<div class="bar" aria-hidden="true"><i style="--s:1.4%;--w:7.6%"></i></div>
+<p>Increased customer retention by 20% through proactive account management and service optimization.</p>
+<details><summary>Responsibilities</summary><ul>
+<li>Conducted market research and competitor analysis.</li>
+<li>Analysed sales and performance KPIs.</li>
+<li>Resolved service issues with cross-functional teams.</li>
+</ul></details>
+</div>
+</section>
+
+<section>
+<h2>PM handbook: bringing structure to competing healthcare projects</h2>
+<p>I created a project management handbook to handle conflicting project demands and to plan and manage the allocation of a 6-member team.</p>
+<ul>
+<li><strong>Risk control:</strong> a RAID log to track risks, assumptions, issues and dependencies.</li>
+<li><strong>Change control:</strong> a change register to record and track change requests.</li>
+<li><strong>Delivery planning:</strong> a project plan to organise the work and timelines.</li>
+<li><strong>Quality gate:</strong> a UAT phase with a planned timeline and formal sign-off.</li>
+</ul>
+</section>
+
+<section>
+<h2>Core skills</h2>
+<div class="grid">
+<div><h3>Project and program management</h3><p>End-to-end delivery, AI/ML projects, PMO governance, scope and schedule, change management, benefits realization, performance baselines.</p></div>
+<div><h3>Methodologies</h3><p>Agile, Scrum, Waterfall, Hybrid, Lean.</p></div>
+<div><h3>Tools</h3><p>Azure DevOps, JIRA, MS Project, MS Office, SharePoint, MS Teams, Visio, Draw.io, ServiceNow.</p></div>
+<div><h3>Reporting and controls</h3><p>KPIs, OKRs, RAID logs, executive dashboards, Earned Value Management, schedule and cost variance.</p></div>
+<div><h3>Leadership</h3><p>Executive stakeholders, vendor management, cross-functional teams, client engagement.</p></div>
+<div><h3>Financial management</h3><p>Budget planning, cost control, forecasting, vendor negotiation.</p></div>
+</div>
+</section>
+
+<section id="case-study">
+<h2>Case study: recovering a paused automation project</h2>
+<p class="when">Real Estate Appraisal Management, for a US-based Credit Union. My role: Project Manager. Team of 8.</p>
+<h3 style="margin-top:1.25rem">The goal</h3>
+<p>The client wanted to automate an appraisal process they ran manually. They shared the steps of that process and the conditions for the outcome.</p>
+<h3 style="margin-top:1.25rem">The challenge</h3>
+<p>After an incremental release, user acceptance testing (UAT) showed that further conditions and criteria needed for the intended outcome had not been shared. The project was paused.</p>
+<h3 style="margin-top:1.25rem">What I did</h3>
+<ul>
+<li>Asked the business user who ran the manual process to demonstrate it.</li>
+<li>Questioned each step to uncover the hidden factors behind the outcome.</li>
+<li>Documented the full requirements in a Business Requirements Document (BRD) and got the business unit’s approval.</li>
+<li>Revised the effort estimate and timeline, then led execution.</li>
+<li>Kept communication with the client open and transparent, building a shared understanding of the missing requirements.</li>
+</ul>
+<h3 style="margin-top:1.25rem">The result</h3>
+<p>The expanded scope passed UAT and went live. The total timeline was 7 months, compared with the original 3-month plan, reflecting the additional requirements.</p>
+<h3 style="margin-top:1.25rem">What I learned</h3>
+<p>Watch the process being performed before finalizing requirements, because experienced users may apply rules they don’t think to mention.</p>
+</section>
+
+<section>
+<h2>Featured projects</h2>
+<div class="grid">
+<div><h3>Credit Union web and mobile apps</h3><p>Led Agile delivery for US financial institutions, improving customer engagement by 25% and ensuring secure, compliant releases.</p></div>
+<div><h3>Enterprise PMO dashboard</h3><p>Improved reporting efficiency by 30% with governance dashboards, KPI baselines and leadership-ready reporting.</p></div>
+<div><h3>Smart classroom rollout</h3><p>Delivered a multi-location digital classroom transformation with strong vendor governance and on-time execution.</p></div>
+<div><h3>HR process automation</h3><p>Streamlined onboarding, appraisal and task workflows, improving transparency and reducing repetitive tracking.</p></div>
+</div>
+</section>
+
+<section>
+<h2>Certifications</h2>
+<ul>
+<li><a href="https://www.credly.com/badges/0379a12c-50c5-490f-aa86-a0f37cab060f" target="_blank" rel="noopener">Project Management Professional (PMP®)</a>, PMI, 2024</li>
+<li><a href="https://www.credly.com/badges/8a5263fe-2a94-4151-aeb1-4c3e2e69d058" target="_blank" rel="noopener">Generative AI Overview for Project Managers</a>, PMI, 2025</li>
+<li><a href="https://www.credly.com/badges/d0f5f5b4-054a-4f75-a192-8e86653f950b" target="_blank" rel="noopener">Practical Application of Gen AI for Project Managers</a>, PMI, 2025</li>
+<li>AI in Infrastructure and Construction Projects, PMI, 2025</li>
+<li><a href="https://www.credly.com/badges/00cf4776-c6ad-427a-a198-847e497506d9" target="_blank" rel="noopener">PMI Citizen Developer Practitioner Skills</a>, PMI, 2025</li>
+<li><a href="https://www.coursera.org/account/accomplishments/records/5USF8BRE7JXR" target="_blank" rel="noopener">Fundamentals of Agile Project Management</a>, PMI, 2024</li>
+<li>Fundamentals of Predictive Project Management, PMI, 2024</li>
+<li>Lean Six Sigma Green Belt, Star Agile, 2024</li>
+<li>Human Resource Business Partner (HRBP), Skill Deck Services, 2022</li>
+</ul>
+</section>
+
+<section>
+<h2>Education</h2>
+<div class="grid">
+<div><h3>MBA, Human Resource Management and Marketing</h3><p>Mahatma Gandhi University, Kerala, 2014</p></div>
+<div><h3>BSc, Biotechnology</h3><p>Mahatma Gandhi University, Kerala, 2012</p></div>
+</div>
+</section>
+</main>
+
+<footer>
+<h2>Let’s connect</h2>
+<p><a href="mailto:firu.douzi@gmail.com">firu.douzi@gmail.com</a><br>
+<a href="https://www.linkedin.com/in/firdousikarim/">LinkedIn profile</a><br>Kerala, India</p>
+</footer>
 </body>
 </html>
-
