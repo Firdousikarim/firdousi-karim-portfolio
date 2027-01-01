@@ -33,6 +33,17 @@ li{margin:.3rem 0}
 .when{color:var(--mute)}
 summary{cursor:pointer;color:var(--accent);font-weight:600}
 .axis{display:flex;justify-content:space-between;color:var(--mute);font-size:.9rem}
+.case-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1rem}
+.case-card{border:1px solid var(--line);border-radius:1rem;padding:1.25rem;background:color-mix(in srgb,var(--bg),var(--accent) 3%)}
+.case-card h3{margin-bottom:.45rem}
+.case-card .meta{color:var(--mute);font-size:.92rem;margin-bottom:.8rem}
+.case-card h4{font-size:1rem;margin:1rem 0 .35rem}
+.case-card ul{margin-top:.25rem}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:.12rem .6rem;margin:.15rem .2rem .15rem 0;font-size:.82rem;color:var(--mute)}
+.section-intro{color:var(--mute);margin:-.55rem 0 1.25rem}
+nav a{text-decoration:none}
+nav a:hover{text-decoration:underline}
+@media print{body{background:white;color:#152538}section{break-inside:avoid}.case-card{break-inside:avoid}}
 </style>
 </head>
 <body>
@@ -45,6 +56,7 @@ summary{cursor:pointer;color:var(--accent);font-weight:600}
 <a href="mailto:firu.douzi@gmail.com">Email me</a>
 <a href="https://www.linkedin.com/in/firdousikarim/">View LinkedIn</a>
 <a href="#experience">See experience</a>
+<a href="#case-study">Project case studies</a>
 </nav>
 </header>
 
@@ -142,24 +154,125 @@ summary{cursor:pointer;color:var(--accent);font-weight:600}
 </section>
 
 <section id="case-study">
-<h2>Case study: recovering a paused automation project</h2>
-<p class="when">Real Estate Appraisal Management, for a US-based Credit Union. My role: Project Manager. Team of 8.</p>
-<h3 style="margin-top:1.25rem">The goal</h3>
-<p>The client wanted to automate an appraisal process they ran manually. They shared the steps of that process and the conditions for the outcome.</p>
-<h3 style="margin-top:1.25rem">The challenge</h3>
-<p>After an incremental release, user acceptance testing (UAT) showed that further conditions and criteria needed for the intended outcome had not been shared. The project was paused.</p>
-<h3 style="margin-top:1.25rem">What I did</h3>
+<h2>Project case studies</h2>
+<p class="section-intro">Selected examples of project delivery, stakeholder coordination, governance and measurable business outcomes. Client identities and sensitive implementation details are intentionally kept confidential.</p>
+
+<div class="case-grid">
+<article class="case-card">
+<span class="tag">Banking &amp; Financial Services</span><span class="tag">Automation</span>
+<h3>Recovering a paused real estate appraisal automation project</h3>
+<p class="meta">US-based Credit Union · Project Manager · Team of 8</p>
+<h4>Business objective</h4>
+<p>Automate a real estate appraisal process that the client had been performing manually, using the business steps and outcome conditions initially provided.</p>
+<h4>Challenge</h4>
+<p>Following an incremental release, UAT identified additional conditions and criteria that had not been captured in the original requirements. The project was paused while the missing business rules were clarified.</p>
+<h4>My contribution</h4>
 <ul>
-<li>Asked the business user who ran the manual process to demonstrate it.</li>
-<li>Questioned each step to uncover the hidden factors behind the outcome.</li>
-<li>Documented the full requirements in a Business Requirements Document (BRD) and got the business unit’s approval.</li>
-<li>Revised the effort estimate and timeline, then led execution.</li>
-<li>Kept communication with the client open and transparent, building a shared understanding of the missing requirements.</li>
+<li>Asked the business user to demonstrate the existing manual process.</li>
+<li>Worked through each step to identify the implicit rules and decision factors.</li>
+<li>Documented the complete requirements in a Business Requirements Document (BRD) and obtained business-unit approval.</li>
+<li>Revised the effort estimate and delivery timeline, then led the subsequent execution.</li>
+<li>Maintained transparent client communication and alignment on the expanded scope.</li>
 </ul>
-<h3 style="margin-top:1.25rem">The result</h3>
-<p>The expanded scope passed UAT and went live. The total timeline was 7 months, compared with the original 3-month plan, reflecting the additional requirements.</p>
-<h3 style="margin-top:1.25rem">What I learned</h3>
-<p>Watch the process being performed before finalizing requirements, because experienced users may apply rules they don’t think to mention.</p>
+<h4>Outcome</h4>
+<p>The expanded solution passed UAT and went live. The overall delivery took seven months against the original three-month plan, reflecting the additional requirements identified.</p>
+<h4>Key learning</h4>
+<p>Observe the real business process before baselining requirements; experienced users may apply decision rules they do not think to mention.</p>
+</article>
+
+<article class="case-card">
+<span class="tag">Banking &amp; Financial Services</span><span class="tag">Digital Applications</span>
+<h3>Credit Union web and mobile application delivery</h3>
+<p class="meta">US financial institutions · Project Manager / IT delivery</p>
+<h4>Business objective</h4>
+<p>Deliver web and mobile application capabilities for financial institution clients, supporting digital customer engagement and secure releases.</p>
+<h4>My contribution</h4>
+<ul>
+<li>Led Agile delivery activities across the project lifecycle.</li>
+<li>Coordinated delivery teams and client stakeholders.</li>
+<li>Supported project planning, progress monitoring and delivery governance.</li>
+<li>Focused on secure and compliant release outcomes.</li>
+</ul>
+<h4>Outcome</h4>
+<p>Customer engagement improved by 25% through the delivered application initiatives.</p>
+<h4>Relevant capabilities</h4>
+<p>Agile delivery, stakeholder coordination, financial-services technology and application project management.</p>
+</article>
+
+<article class="case-card">
+<span class="tag">PMO</span><span class="tag">Performance Reporting</span>
+<h3>Enterprise PMO dashboard and project reporting</h3>
+<p class="meta">Enterprise IT project environment · Project governance</p>
+<h4>Business objective</h4>
+<p>Improve project performance visibility and provide leadership with consistent KPI baselines and management reporting.</p>
+<h4>My contribution</h4>
+<ul>
+<li>Supported the use of governance dashboards and KPI baselines.</li>
+<li>Structured project performance information for leadership reporting.</li>
+<li>Focused reporting on project progress and performance measures.</li>
+</ul>
+<h4>Outcome</h4>
+<p>Reporting efficiency improved by 30% through governance dashboards, KPI baselines and leadership-ready reporting.</p>
+<h4>Relevant capabilities</h4>
+<p>PMO governance, KPI frameworks, executive reporting and performance management.</p>
+</article>
+
+<article class="case-card">
+<span class="tag">Government</span><span class="tag">Education Infrastructure</span>
+<h3>Multi-location smart classroom rollout</h3>
+<p class="meta">Government education initiative · Delivery coordination</p>
+<h4>Business objective</h4>
+<p>Support a multi-location digital classroom transformation across the education environment.</p>
+<h4>My contribution</h4>
+<ul>
+<li>Coordinated implementation activities with vendors and stakeholders.</li>
+<li>Supported delivery tracking and execution follow-up.</li>
+<li>Applied vendor governance and schedule-focused coordination.</li>
+</ul>
+<h4>Outcome</h4>
+<p>Delivered the multi-location smart classroom rollout with vendor governance and on-time execution.</p>
+<h4>Relevant capabilities</h4>
+<p>Vendor management, implementation coordination, stakeholder engagement and infrastructure delivery.</p>
+</article>
+
+<article class="case-card">
+<span class="tag">Business Process Automation</span><span class="tag">HR Operations</span>
+<h3>HR process automation and workflow streamlining</h3>
+<p class="meta">Internal business processes · Process improvement</p>
+<h4>Business objective</h4>
+<p>Improve the transparency and tracking of onboarding, appraisal and task-related workflows.</p>
+<h4>My contribution</h4>
+<ul>
+<li>Supported streamlining of onboarding and appraisal processes.</li>
+<li>Helped improve workflow visibility and task tracking.</li>
+<li>Focused on reducing repetitive manual tracking activities.</li>
+</ul>
+<h4>Outcome</h4>
+<p>Improved process transparency and reduced repetitive tracking through workflow streamlining.</p>
+<h4>Relevant capabilities</h4>
+<p>Business process improvement, requirements coordination, workflow management and stakeholder communication.</p>
+</article>
+
+<article class="case-card">
+<span class="tag">Healthcare</span><span class="tag">Project Governance</span>
+<h3>Project management handbook for competing healthcare projects</h3>
+<p class="meta">Healthcare project delivery · Project Manager · Team of 6</p>
+<h4>Business objective</h4>
+<p>Create a consistent approach to manage competing project demands and plan the allocation of a six-member team.</p>
+<h4>My contribution</h4>
+<ul>
+<li>Created a project management handbook to structure project planning and team allocation.</li>
+<li>Introduced a RAID log to track risks, assumptions, issues and dependencies.</li>
+<li>Created a change register to record and track change requests.</li>
+<li>Used a project plan to organize work and timelines.</li>
+<li>Included a UAT phase with a planned timeline and formal sign-off.</li>
+</ul>
+<h4>Outcome</h4>
+<p>Established a documented project-control approach covering risk, change, planning and UAT sign-off.</p>
+<h4>Relevant capabilities</h4>
+<p>Healthcare project management, resource planning, RAID management, change control and quality governance.</p>
+</article>
+</div>
 </section>
 
 <section>
